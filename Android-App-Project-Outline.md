@@ -150,4 +150,17 @@ Repository created for project development.
 <img width="843" height="1767" alt="3" src="https://github.com/user-attachments/assets/7fa07ccd-2431-487f-ba00-2be206c63513" />
 <img width="843" height="1767" alt="4" src="https://github.com/user-attachments/assets/6f39162e-e9a0-4b4b-8b01-24e66ac46d29" />
 <img width="843" height="1767" alt="5" src="https://github.com/user-attachments/assets/ae1ce690-13ec-4eb8-8b13-ac859be0542f" />
+Version Changelog
+
+Version 1.0 – Initial Outline Submission
+Defined project concept and identified business problem
+Selected Android development platform and tools
+Created initial wireframes and workflow structure
+
+Version 2.0 – Module 5 Update
+Refined navigation structure and user interface layout
+Expanded low stock alert functionality planning
+Improved project documentation and README clarity
+Aligned GitHub repository and Wiki with updated outline
+
 
