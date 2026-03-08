@@ -1,15 +1,15 @@
 # Application Functionality
 
-Quick Stock provides several features that allow employees to quickly perform inventory spot checks.
+Quick Stock provides several features that allow employees to quickly perform inventory spot checks and monitor stock levels in fast-paced work environments.
 
 ## Core Functions
-- Login authentication
-- Inventory quantity updates
-- Automatic low stock alerts
-- Color indicators for stock levels
-- Timestamp tracking
+- Employee login authentication
+- Inventory quantity updates during spot checks
+- Automatic detection of low stock items
+- Color indicators showing inventory status (critical or low)
+- Timestamp tracking for the most recent inventory update
 
 ## Secondary Functions
-- Inventory categories
-- Settings configuration
-- Navigation shortcuts
+- Inventory category organization
+- Application settings configuration
+- Navigation shortcuts for faster access to key features
