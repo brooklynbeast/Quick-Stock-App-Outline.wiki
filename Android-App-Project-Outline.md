@@ -1,166 +1,50 @@
-# Quick Stock – Android App Project Outline
-Module 2 – Android App Development
+# Quick Stock – Android Inventory Application
+
+## Project Overview
+Quick Stock is an Android-based inventory spot check application designed for fast-paced work environments. The application allows employees to quickly update inventory quantities, detect low stock items, and view alerts without navigating complicated systems.
+
+The goal of the project is to demonstrate how a simple mobile application can improve inventory tracking efficiency during busy shifts.
 
 ---
 
-## I. Project Description
+## Problem Addressed
+Many workplaces still rely on paper notes or informal tracking for inventory spot checks. This often results in inventory shortages being discovered too late.
 
-### Application Name
-Quick Stock
-
-### Overview
-Quick Stock is an Android-based inventory spot check application designed for fast-paced work environments. The purpose of this app is to simplify quick inventory updates during busy shifts. Employees will be able to update item quantities, identify low stock items, and view alerts without navigating complex systems. The design focuses on speed, simplicity, and one-handed usability.
-
-### Target Users
-- Retail employees
-- Shift supervisors
-- Store managers
-- Warehouse staff
-
-### Term Goals
-- Develop a working Android prototype
-- Implement login functionality
-- Create inventory spot check screen
-- Implement low stock alert system
-- Store updates in a local database
-- Demonstrate functional UI navigation
+Quick Stock solves this problem by providing a fast tap-based system that allows employees to update inventory levels and automatically detect low stock items.
 
 ---
 
-## II. Problem Addressing
-
-### Current Problem
-In many work environments, inventory shortages are discovered too late. Spot checks are often written on paper or tracked informally. This causes delays, errors, and inefficiencies.
-
-### Why This Matters
-- Customers experience out-of-stock items
-- Employees waste time searching for products
-- Managers lack real-time visibility
-- Operational efficiency decreases
-
-### Proposed Solution
-Quick Stock provides a fast tap-based system for updating inventory. The app automatically detects low stock levels and highlights critical items. This reduces time spent performing spot checks and improves accuracy.
+## Platform
+- Android Operating System
+- Android Studio
+- Android SDK
+- Minimum Android Version: Android 10+
+- Local database using SQLite or Room
 
 ---
 
-## III. Platform
-
-- Platform: Android Operating System
-- Development Environment: Android Studio
-- SDK: Android SDK
-- Testing: Emulator and physical device
-- Minimum Version: Android 10+
-- Connectivity: Designed to function offline (future cloud integration possible)
+## Core Features
+- Employee login authentication
+- Inventory spot check updates
+- Automatic low stock alerts
+- Color-coded stock indicators
+- Timestamp tracking
 
 ---
 
-## IV. Front-End and Back-End Support
+## Screens
+The application contains the following screens:
 
-### Front-End Screens
-- Login Screen (Employee ID and Password)
-- Dashboard Screen
+- Login Screen
+- Dashboard
 - Spot Check Screen
 - Low Stock Alert Screen
 - Settings Screen
-- Optional Bottom Navigation (Home, Check, Alerts, History)
-
-### Back-End Support
-- Local database using SQLite or Room
-- Stores item name, quantity, timestamp, and alert status
-- Tracks last updated time
-
-### Security
-- Basic employee authentication
-- Local data storage protection
 
 ---
 
-## V. Functionality
-
-### Core Features
-- Employee login authentication
-- Start/Stop inventory spot check
-- Quantity input fields
-- Automatic low stock detection
-- Critical stock indicator (Red)
-- Low stock indicator (Yellow)
-- Submit update button
-- Mark alerts as reviewed
-- Display last updated timestamp
-
-### Secondary Features
-- Inventory categories
-- Settings configuration
-- Historical tracking of checks
-- Bottom navigation for faster access
-
----
-
-## VI. Design (Wireframes)
-
-### Wireframe Process
-The initial wireframes were created using pen and paper to focus on layout and flow. The design was then recreated digitally for alignment and clarity. The goal was to minimize the number of taps required to complete a spot check.
-
-### Screen Breakdown
-
-#### Login Screen
-- App Title: Quick Stock
-- Employee ID input
-- Password input
-- Log In button
-
-#### Dashboard Screen
-- Start Spot Check
-- View Alerts
-- Inventory Categories
-- Settings
-- Last Updated display
-
-#### Spot Check Screen
-- Item list (Milk, Bread, Cleaning Supplies)
-- Quantity input fields
-- Low stock indicator
-- Submit Update button
-
-#### Low Stock Alert Screen
-- Item status list
-- Red indicator for critical items
-- Yellow indicator for low items
-- Mark as Reviewed button
-
-### Alternative Navigation
-A bottom navigation bar (Home, Check, Alerts, History) may improve usability by reducing extra steps and increasing speed during busy shifts.
-
----
-
-## VII. Future Enhancements
-- Barcode scanning integration
+## Future Enhancements
+- Barcode scanning
 - Cloud database synchronization
-- Role-based access (Manager vs Employee)
-- Analytics dashboard for inventory trends
-
----
-
-## Project Status
-Wireframes completed.
-Initial documentation complete.
-Repository created for project development.
-<img width="843" height="1767" alt="1" src="https://github.com/user-attachments/assets/23559c3f-b612-461a-b1ed-b95208c5ac58" />
-<img width="843" height="1767" alt="2" src="https://github.com/user-attachments/assets/8a2a3126-6a34-4c8a-b8d2-2f396d0d7173" />
-<img width="843" height="1767" alt="3" src="https://github.com/user-attachments/assets/7fa07ccd-2431-487f-ba00-2be206c63513" />
-<img width="843" height="1767" alt="4" src="https://github.com/user-attachments/assets/6f39162e-e9a0-4b4b-8b01-24e66ac46d29" />
-<img width="843" height="1767" alt="5" src="https://github.com/user-attachments/assets/ae1ce690-13ec-4eb8-8b13-ac859be0542f" />
-Version Changelog
-
-Version 1.0 – Initial Outline Submission
-Defined project concept and identified business problem
-Selected Android development platform and tools
-Created initial wireframes and workflow structure
-
-Version 2.0 – Module 5 Update
-Refined navigation structure and user interface layout
-Expanded low stock alert functionality planning
-Improved project documentation and README clarity
-Aligned GitHub repository and Wiki with updated outline
-
-
+- Role-based access control
+- Inventory analytics dashboard
